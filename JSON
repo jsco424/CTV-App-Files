@@ -1,0 +1,39 @@
+{
+  "version": "0.1.1",
+  "services": [
+    {
+      "id": "netflix",
+      "name": "Netflix",
+      "poster": "https://raw.githubusercontent.com/jsco424/ctv-signin-catalog/main/art/netflix.png",
+      "store": { "roku": "https://channelstore.roku.com/details/netflix" },
+      "signin": {
+        "deviceCodeUrl": "https://www.netflix.com/tv8",
+        "helpUrl": "https://help.netflix.com/en/node/47043",
+        "qrPreferred": true
+      }
+    },
+    {
+      "id": "primevideo",
+      "name": "Prime Video",
+      "poster": "https://raw.githubusercontent.com/jsco424/ctv-signin-catalog/main/art/prime.png",
+      "store": { "roku": "https://channelstore.roku.com/details/prime-video" },
+      "signin": {
+        "helpUrl": "https://www.primevideo.com/help",
+        "qrPreferred": true
+      }
+    },
+    {
+      "id": "hulu",
+      "name": "Hulu",
+      "poster": "https://raw.githubusercontent.com/jsco424/ctv-signin-catalog/main/art/hulu.png",
+      "store": { "roku": "https://channelstore.roku.com/details/hulu" },
+      "signin": {
+        "helpUrl": "https://help.hulu.com/s/article/hulu-activate",
+        "qrPreferred": true
+      }
+    }
+  ]
+}
+
+
+
